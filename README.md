@@ -6,7 +6,6 @@
 <h3 align="center">Back-end developer from Ukraine 🇺🇦 · PHP &amp; Laravel</h3>
 
 <p align="center">
-  <a href="https://grizerl.github.io/Resume/"><img src="https://img.shields.io/badge/Resume-0d1117?style=for-the-badge&logo=readthedocs&logoColor=58a6ff" alt="Resume"/></a>
   <a href="https://www.linkedin.com/in/dmytro-pavlikha-7055572b8/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="mailto:g397618@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
 </p>
